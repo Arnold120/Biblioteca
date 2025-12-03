@@ -1,0 +1,9 @@
+# Ignorar archivos de entorno
+.env
+
+# Ignorar carpetas de Visual Studio
+.vs/
+
+# Ignorar binarios y carpetas generadas
+bin/
+obj/
